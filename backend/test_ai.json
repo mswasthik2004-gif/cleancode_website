@@ -1,0 +1,9 @@
+{
+  "action": "ai_copilot_analyze",
+  "title": "Test ML Project",
+  "client": "TestCo",
+  "topic": "ML, React",
+  "description": "Python TensorFlow NLP backend with React UI and Docker deployment",
+  "duration": "3",
+  "budget": "50000"
+}

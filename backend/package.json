@@ -1,0 +1,25 @@
+{
+  "name": "cleancode-backend",
+  "version": "1.0.0",
+  "description": "Express backend with SQLite for Cleancode Club",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "start:py": "python -m uvicorn main:app --port 5000 --host 127.0.0.1",
+    "dev": "nodemon server.js",
+    "db:init": "node scripts/db_init.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.2.0",
+    "nodemailer": "^9.0.3",
+    "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}

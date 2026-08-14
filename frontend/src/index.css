@@ -1,0 +1,28 @@
+/* ═══════════════════════════════════════════════════════════════════
+   index.css — Minimal base reset only.
+   All design tokens, variables, and app styles live in styles.css
+   DO NOT add :root variables here — use styles.css exclusively.
+═══════════════════════════════════════════════════════════════════ */
+
+/* Base reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+#root {
+  width: 100%;
+  max-width: 100%;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  /* text-align: center REMOVED — was leaking center-align into dashboard forms/tables */
+}
