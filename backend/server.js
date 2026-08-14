@@ -62,7 +62,10 @@ connectDB();
 // Middleware
 app.use(cors({
   origin: (origin, callback) => {
-    if (!origin || origin.startsWith('http://localhost:') || origin.startsWith('http://127.0.0.1:')) {
+    if (!origin || 
+        origin.startsWith('http://localhost:') || 
+        origin.startsWith('http://127.0.0.1:') || 
+        origin.includes('github.io')) {
       callback(null, true);
     } else {
       callback(new Error('Blocked by CORS policy'));
@@ -70,6 +73,7 @@ app.use(cors({
   },
   credentials: true
 }));
+
 app.use(express.json());
 
 // Helper Promise wrappers for database access
